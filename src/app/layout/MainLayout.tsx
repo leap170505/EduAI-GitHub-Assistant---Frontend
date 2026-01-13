@@ -1,7 +1,6 @@
-import React from 'react'
-import LeftBar from '../../features/shell/components/LeftBar'
-import MainBar from '../../features/shell/components/MainBar'
-import MainPanel from '../../features/shell/components/MainPanel'
+import LeftBar from '@/features/shell/components/LeftBar'
+import MainBar from '@/features/shell/components/MainBar'
+import MainPanel from '@/features/shell/components/MainPanel'
 import { ResizableHandle, ResizablePanel, ResizablePanelGroup } from '@/shared/components/ui/resizable'
 
 const MainLayout = () => {

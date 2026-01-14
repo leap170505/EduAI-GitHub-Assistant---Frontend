@@ -11,7 +11,7 @@ const router = createBrowserRouter([
     element: <MainLayout />,
     children: [
           { index: true, element: <NonSelected /> }, // nothing selected
-          { path: '/assignment', element: <Assignment /> }, // nothing selected
+          { path: '/assignment', element: <Assignment /> },//nothing selected
 
     ],
   },
